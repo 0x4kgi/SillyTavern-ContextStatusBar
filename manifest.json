@@ -1,0 +1,12 @@
+{
+    "display_name": "ContextStatusBar",
+    "loading_order": 101,
+    "js": "index.js",
+    "css": "style.css",
+    "author": "0x4kgi",
+    "version": "0.1.0",
+    "homePage": "https://github.com/0x4kgi/SillyTavern-ContextStatusBar",
+    "auto_update": false,
+    "minimum_client_version": "1.17.0",
+    "description": "ContextStatusBar"
+}

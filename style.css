@@ -1,0 +1,79 @@
+/*
+This file contains code from IceFog72/SillyTavern-ProbablyTooManyTabs
+Original Repository: https://github.com/IceFog72/SillyTavern-ProbablyTooManyTabs
+Original Author: IceFog72
+style.css source: https://github.com/IceFog72/SillyTavern-ProbablyTooManyTabs/blob/4a2b0347c5f7cc857e6d1fd28b4bcb4b81938ca1/style.css
+License: GNU GPL v3.0
+
+Modifications:
+  - Only keeping CSS classes that is related to the context status bar
+  - Minor color mixing changes, personal preference.
+*/
+
+/*
+CSS snippet source: https://github.com/IceFog72/SillyTavern-ProbablyTooManyTabs/blob/4a2b0347c5f7cc857e6d1fd28b4bcb4b81938ca1/style.css#L1887-L1946
+*/
+#context-status-bar {
+  display: none;
+  height: 4px !important;
+  min-height: 4px !important;
+  background-color: rgba(150, 150, 150, 0.3);
+  flex-direction: row;
+  width: 100% !important;
+  position: relative !important;
+  z-index: 10;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+#context-scale-bar {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 100%;
+}
+
+.csb-segment {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: bold;
+  color: white;
+  text-shadow: 0 0 2px black;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+/* 
+Changed colors to not include mixing. Just raw colors instead.
+
+.csb-system changed to white, to be more visible. Personal preference.
+*/
+.csb-system {
+  background-color: #fff;
+}
+
+.csb-prompt {
+  background-color: #ff4d4d;
+}
+
+.csb-world {
+  background-color: #f1c40f;
+}
+
+.csb-chat {
+  background-color: #2ecc71;
+}
+
+.csb-anchors {
+  background-color: #4a90e2;
+}
+
+.csb-remaining {
+  background-color: color-mix(in srgb, var(--ST-Main-Text), transparent 90%);
+  color: color-mix(in srgb, var(--ST-Main-Text), transparent 50%);
+  text-shadow: none;
+}
